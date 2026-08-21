@@ -16,6 +16,7 @@ Research phase deliverable for the debt-monitor project: **what data exists, whe
 | [08-js-gated-sources.md](08-js-gated-sources.md) | JS-gated sources: value/effort analysis + verdicts | 5 | — |
 | [09-econ-news-feeds.md](09-econ-news-feeds.md) | Economic news: official RSS, wires, Google News RSS, GDELT | 15+ | 13 |
 | [10-fi-earnings-calls.md](10-fi-earnings-calls.md) | FI earnings calls & filings: EDGAR APIs, transcripts, 13F | 8 | 5 |
+| [11-literature-debt-crisis.md](11-literature-debt-crisis.md) | Literature review: debt, crises, sustainability (22 works) | 22 | — |
 
 Each dossier follows the same card format — **What / Coverage / Frequency & lag / Access (exact working endpoint) / License & cost / Sample series (ID, latest obs date + value) / Verified (result) / Notes & pitfalls** — and closes with a country × frequency matrix and an honest Gaps section. Failed/blocked sources are documented with evidence (that's what the ❌/⚠️ cards are for) so we never re-litigate them.
 
@@ -32,6 +33,8 @@ Each dossier follows the same card format — **What / Coverage / Frequency & la
 2. BIS bulk lives at **`data.bis.org/static/bulk/…`** (www.bis.org paths 404; stats.bis.org serves an HTML shell on bulk paths).
 3. IMF: use **`api.imf.org/external/sdmx/2.1`** (datamapper is Akamai-403 from here).
 4. ONS API is **decommissioned** (2024-11-25); NY Fed HHDC, BoE IADB/MLAR, EBA dashboard, ChinaBond, FBIL/CCIL, RBI DBIE are all **gated for anonymous scripts** — see the Gaps sections.
+
+Literature: [references.bib](references.bib) (22 BibTeX entries with abstracts + DOIs) annotated in [11-literature-debt-crisis.md](11-literature-debt-crisis.md).
 
 Acquired datasets (first pipeline outputs): [../data/](../data) — `wb_npl_annual.csv` (154 economies, 2000–2025), `imf_fsi_npl.csv` (152 countries, quarterly where reported) via [../scripts/acquire_npl.py](../scripts/acquire_npl.py).
 
